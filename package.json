@@ -12,7 +12,7 @@
     "test:debug": "playwright test --debug"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.1.16",
+    "@tailwindcss/vite": "^4.1.17",
     "@playwright/test": "^1.56.0",
     "@types/node": "24.9.2",
     "autoprefixer": "^10.4.21",
